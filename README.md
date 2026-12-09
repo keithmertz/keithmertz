@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Keith Mertz
 
-<!--
-**keithmertz/keithmertz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Thank you for checking out my GitHub!
 
-Here are some ideas to get you started:
+Currently expanding my capabilities in offensive
+security, application security, and detection engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certifications
+
+- CompTIA Security+
+- CompTIA Network+
+- CompTIA A+
+- CompTIA CySa+ In progress (expected December 2026)
+- OSCP In progress
+
+## Professional Experience
+
+- Endpoint detection and response
+- Malware analysis and remediation
+- Threat hunting and IOC analysis
+- Identity and email security investigations
+- Network security and firewall administration
+
+## Technical Skills
+
+- Burp Suite, Kali Linux, Wireshark
+- Splunk, Microsoft Sentinel
+- PowerShell, Python
+- Active Directory, Microsoft Entra ID
+- EDR, MITRE ATT&CK, OWASP
+
+## Current Focus
+
+- Web application penetration testing
+- Active Directory security
+- Detection engineering
+- Vulnerability research
+
+## Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/keith-mertz/
